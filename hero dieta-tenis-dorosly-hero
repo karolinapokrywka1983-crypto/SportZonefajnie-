@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dieta dorosłego tenisisty - SportZone</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<nav>
+
+<h2>🏆 SportZone</h2>
+
+<ul>
+<li><a href="index.html">Start</a></li>
+<li><a href="dyscypliny.html">Dyscypliny</a></li>
+<li><a href="tenis.html">Tenis</a></li>
+<li><a href="tenis-dieta.html">Dieta</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+
+
+<section class="hero">
+
+<h1>🏆 Dieta dorosłego tenisisty</h1>
+
+<p>Odżywianie wspierające najwyższą wydolność i regenerację</p>
+
+</section>
+
+
+
+<section class="cards">
+
+
+<div class="card">
+
+<h2>🥣 Śniadanie</h2>
+
+<p>
+Owsianka z owocami.<br>
+Jajka lub omlet.<br>
+Pełnoziarniste pieczywo.<br>
+Woda lub herbata.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🍌 Posiłek przed treningiem</h2>
+
+<p>
+Banan lub ryż.<br>
+Jogurt naturalny.<br>
+Lekki posiłek bogaty w węglowodany.<br>
+Dużo wody.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🍗 Obiad</h2>
+
+<p>
+Kurczak, indyk lub ryba.<br>
+Ryż, makaron lub kasza.<br>
+Duża porcja warzyw.<br>
+Zdrowe tłuszcze.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🥗 Regeneracja po treningu</h2>
+
+<p>
+Posiłek bogaty w białko.<br>
+Owoce i warzywa.<br>
+Koktajl proteinowy lub twaróg.<br>
+Odpowiednia ilość snu.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>💧 Nawodnienie</h2>
+
+<p>
+Regularne picie wody.<br>
+Uzupełnianie elektrolitów.<br>
+Nawadnianie przed, w trakcie i po treningu.
+</p>
+
+</div>
+
+
+</section>
+
+
+
+<footer>
+
+<p>© 2026 SportZone</p>
+
+</footer>
+
+
+</body>
+
+</html>

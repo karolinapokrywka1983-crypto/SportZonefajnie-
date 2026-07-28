@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Profesjonalista - SportZone</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style-tenis.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<nav>
+
+<h2>🏆 SportZone</h2>
+
+<ul>
+<li><a href="index.html">Start</a></li>
+<li><a href="dyscypliny.html">Dyscypliny</a></li>
+<li><a href="tenis.html">Tenis</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+
+
+<section class="hero">
+
+<h1>🏆 Trening tenisisty – Profesjonalista</h1>
+
+<p>Najwyższy poziom przygotowania fizycznego, technicznego i mentalnego</p>
+
+</section>
+
+
+
+<section class="cards">
+
+
+
+<div class="card">
+
+<h2>🔥 Rozgrzewka (20 minut)</h2>
+
+<p>
+🏃 Intensywny bieg i ćwiczenia koordynacyjne.<br>
+🤸 Dynamiczne rozciąganie.<br>
+⚡ Sprinty i reakcja na sygnał.<br>
+🎾 Odbicia z dużą intensywnością.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>🎾 Technika</h2>
+
+<p>
+Forehand i backhand na najwyższym poziomie.<br>
+Woleje i smecze.<br>
+Precyzyjne uderzenia kończące.<br>
+Zmiana rotacji piłki.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>💪 Przygotowanie fizyczne</h2>
+
+<p>
+Trening siłowy.<br>
+Ćwiczenia eksplozywne.<br>
+Wytrzymałość.<br>
+Stabilizacja i mięśnie głębokie.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>⚡ Szybkość i praca nóg</h2>
+
+<p>
+Sprinty wielokierunkowe.<br>
+Praca na drabince koordynacyjnej.<br>
+Zmiana kierunku biegu.<br>
+Reakcja na bodźce.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>🧠 Taktyka meczowa</h2>
+
+<p>
+Analiza przeciwnika.<br>
+Schematy rozegrania punktów.<br>
+Taktyka serwisowa.<br>
+Przygotowanie do turniejów.
+</p>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>💧 Regeneracja</h2>
+
+<p>
+Nawodnienie organizmu.<br>
+Rolowanie i rozciąganie.<br>
+Odnowa biologiczna.<br>
+Sen oraz odpowiednia dieta.
+</p>
+
+</div>
+
+
+
+</section>
+
+
+
+<footer>
+
+<p>© 2026 SportZone</p>
+
+</footer>
+
+
+
+</body>
+
+</html>

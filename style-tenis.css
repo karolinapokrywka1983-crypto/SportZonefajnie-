@@ -1,0 +1,141 @@
+/* TRENING TENISISTY */
+
+.trening-tenis-hero {
+
+    background: linear-gradient(
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1622279457486-62dcc4a431d6");
+
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+
+/* AMATOR */
+
+.amator-tenis-hero {
+
+    background: linear-gradient(
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1554068865-24cecd4e34b8");
+
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+
+/* AMATOR PLUS */
+
+.amator-plus-tenis-hero {
+
+    background: linear-gradient(
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1560012057-4372e14c5085");
+
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+
+/* PROFESJONALISTA */
+
+.pro-tenis-hero {
+
+    background: linear-gradient(
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0");
+
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+
+/* DIETA TENISISTY */
+
+.dieta-tenis-hero {
+
+    background: linear-gradient(
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1622279457486-62dcc4a431d6");
+
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+
+/* DIETA TENISISTY 6-10 LAT */
+
+.dieta-tenis6-10-hero {
+
+    background: linear-gradient(
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1542144582-1ba00456b5e3");
+
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+
+/* DIETA TENISISTY 11-14 LAT */
+
+.dieta-tenis11-14-hero {
+
+    background: linear-gradient(
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1554068865-24cecd4e34b8");
+
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+
+/* DIETA TENISISTY 15-18 LAT */
+
+.dieta-tenis15-18-hero {
+
+    background: linear-gradient(
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1517649763962-0c623066013b");
+
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+
+/* DIETA DOROSŁEGO TENISISTY */
+
+.dieta-tenis-dorosly-hero {
+
+    background: linear-gradient(
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1499510318569-1a3d67dc3976");
+
+    background-size: cover;
+    background-position: center;
+
+}

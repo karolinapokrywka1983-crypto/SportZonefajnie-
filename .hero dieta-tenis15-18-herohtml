@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dieta tenisisty 15-18 lat - SportZone</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<nav>
+
+<h2>🏆 SportZone</h2>
+
+<ul>
+<li><a href="index.html">Start</a></li>
+<li><a href="dyscypliny.html">Dyscypliny</a></li>
+<li><a href="tenis.html">Tenis</a></li>
+<li><a href="tenis-dieta.html">Dieta</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+
+
+<section class="hero">
+
+<h1>🎾 Dieta tenisisty 15–18 lat</h1>
+
+<p>Odżywianie wspierające intensywne treningi i rozwój zawodnika</p>
+
+</section>
+
+
+
+<section class="cards">
+
+
+<div class="card">
+
+<h2>🥣 Śniadanie</h2>
+
+<p>
+Owsianka z owocami i orzechami.<br>
+Jajka lub twarożek.<br>
+Pełnoziarniste pieczywo.<br>
+Woda.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🍌 Przekąska przed treningiem</h2>
+
+<p>
+Banan lub jabłko.<br>
+Jogurt naturalny.<br>
+Kanapka pełnoziarnista.<br>
+Lekki posiłek dodający energii.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🍗 Obiad</h2>
+
+<p>
+Kurczak, indyk lub ryba.<br>
+Ryż, makaron pełnoziarnisty lub kasza.<br>
+Duża porcja warzyw.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🥗 Kolacja</h2>
+
+<p>
+Twarożek, jajka lub chude mięso.<br>
+Warzywa.<br>
+Zdrowe tłuszcze i pieczywo pełnoziarniste.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>💧 Nawodnienie</h2>
+
+<p>
+Regularne picie wody przez cały dzień.<br>
+Uzupełnianie płynów przed, w trakcie i po treningu.
+</p>
+
+</div>
+
+
+</section>
+
+
+
+<footer>
+
+<p>© 2026 SportZone</p>
+
+</footer>
+
+
+</body>
+
+</html>

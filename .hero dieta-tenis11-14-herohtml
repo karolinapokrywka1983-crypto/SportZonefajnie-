@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dieta tenisisty 11-14 lat - SportZone</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<nav>
+
+<h2>🏆 SportZone</h2>
+
+<ul>
+<li><a href="index.html">Start</a></li>
+<li><a href="dyscypliny.html">Dyscypliny</a></li>
+<li><a href="tenis.html">Tenis</a></li>
+<li><a href="tenis-dieta.html">Dieta</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+
+
+<section class="hero">
+
+<h1>🎾 Dieta tenisisty 11–14 lat</h1>
+
+<p>Odżywianie wspierające rozwój i regularne treningi</p>
+
+</section>
+
+
+
+<section class="cards">
+
+
+<div class="card">
+
+<h2>🥣 Śniadanie</h2>
+
+<p>
+Owsianka z bananem i borówkami.<br>
+Jajecznica lub kanapki pełnoziarniste.<br>
+Woda lub mleko.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🍎 Drugie śniadanie</h2>
+
+<p>
+Jogurt naturalny.<br>
+Kanapka z szynką lub serem.<br>
+Jabłko lub banan.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🍗 Obiad</h2>
+
+<p>
+Kurczak, indyk lub ryba.<br>
+Ryż, makaron lub kasza.<br>
+Duża porcja warzyw.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🥗 Kolacja</h2>
+
+<p>
+Twarożek lub jajka.<br>
+Pieczywo pełnoziarniste.<br>
+Warzywa.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>💧 Nawodnienie</h2>
+
+<p>
+Pij wodę regularnie przez cały dzień.<br>
+Pamiętaj o nawodnieniu przed, w trakcie i po treningu.
+</p>
+
+</div>
+
+
+</section>
+
+
+
+<footer>
+
+<p>© 2026 SportZone</p>
+
+</footer>
+
+
+</body>
+
+</html>
